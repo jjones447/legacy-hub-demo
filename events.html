@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Events — Legacy Home &amp; Respite Care Foundation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="demo-banner"><strong>DEMO PREVIEW</strong> · sample data only · built by X-Centric as a working preview for Legacy Home &amp; Respite Care Foundation</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <div class="brand-mark">L</div>
+      <div class="brand-name">Legacy<small>Home &amp; Respite Care Foundation</small></div>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.main-nav').classList.toggle('open')">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="programs.html">Programs</a>
+      <a href="resources.html">Resource Hub</a>
+      <a href="events.html" class="active">Events</a>
+      <a href="portal.html" class="nav-portal">Caregiver Portal</a>
+      <a href="index.html#donate" class="nav-cta">Donate</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" style="padding: 56px 0 64px;">
+  <div class="container">
+    <h1 style="font-size: clamp(30px, 4vw, 44px);">Events</h1>
+    <p class="lede">Register in one click — your registration, attendance, and follow-up all connect to your caregiver profile automatically.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="card-grid">
+      <div class="card event-card">
+        <div class="event-date"><div class="month">Jul</div><div class="day">14</div></div>
+        <div style="flex:1;">
+          <span class="badge badge-plum">Support Group</span>
+          <h3 style="font-size: 19px; margin: 8px 0 4px;">Caregiver Coffee &amp; Connect</h3>
+          <div class="event-meta">Tuesday · 10:00–11:30 AM · Community Room</div>
+          <p class="small muted mb-8">Coffee, conversation, and connection with fellow caregivers. Drop-ins welcome; registration helps us plan.</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <button class="btn btn-plum btn-sm" onclick="openRegister('Caregiver Coffee & Connect — Jul 14')">Register</button>
+            <span class="small muted">14 registered</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card event-card">
+        <div class="event-date"><div class="month">Jul</div><div class="day">22</div></div>
+        <div style="flex:1;">
+          <span class="badge badge-green">Workshop</span>
+          <h3 style="font-size: 19px; margin: 8px 0 4px;">Dementia Care Basics</h3>
+          <div class="event-meta">Wednesday · 6:00–7:30 PM · Virtual (link after registration)</div>
+          <p class="small muted mb-8">A practical skills workshop for new caregivers: communication, safety, routines, and caring for yourself too.</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <button class="btn btn-plum btn-sm" onclick="openRegister('Dementia Care Basics — Jul 22')">Register</button>
+            <span class="small muted">22 registered</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card event-card">
+        <div class="event-date"><div class="month">Aug</div><div class="day">02</div></div>
+        <div style="flex:1;">
+          <span class="badge badge-amber">Wellness</span>
+          <h3 style="font-size: 19px; margin: 8px 0 4px;">Wellness Grant Info Session</h3>
+          <div class="event-meta">Saturday · 11:00 AM · Virtual</div>
+          <p class="small muted mb-8">Everything about our wellness grants: eligibility, the wellness course, application tips, and Q&amp;A.</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <button class="btn btn-plum btn-sm" onclick="openRegister('Wellness Grant Info Session — Aug 2')">Register</button>
+            <span class="small muted">9 registered</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card event-card">
+        <div class="event-date"><div class="month">Aug</div><div class="day">16</div></div>
+        <div style="flex:1;">
+          <span class="badge badge-blue">Community</span>
+          <h3 style="font-size: 19px; margin: 8px 0 4px;">Respite Day at the Center <span class="badge badge-blue">Preview</span></h3>
+          <div class="event-meta">Saturday · 9:00 AM–3:00 PM · Future Community Center</div>
+          <p class="small muted mb-8">A preview of on-site respite: drop your loved one off with our care team and take the day for you.</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <button class="btn btn-plum btn-sm" onclick="openRegister('Respite Day at the Center — Aug 16')">Register</button>
+            <span class="small muted">6 registered · capacity 12</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card mt-32" style="background: var(--sand); border-style: dashed;">
+      <p class="small" style="margin: 0;"><strong>How staff manage this page:</strong> by chat — <em>"post a respite event next Thursday 10–noon at the center, registration open."</em> The assistant drafts it, staff preview and confirm, and it goes live. Attendance flows back to each caregiver's record for follow-up.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Registration modal -->
+<div class="modal-overlay" id="registerModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeRegister()">✕</button>
+    <h3 id="regTitle">Register</h3>
+    <p class="sub">One quick form — no re-typing your details every time.</p>
+    <form id="regForm" onsubmit="return submitRegister(event)">
+      <div class="field">
+        <label for="regName">Your name</label>
+        <input id="regName" type="text" placeholder="e.g., Maria Gonzalez" required>
+      </div>
+      <div class="field">
+        <label for="regEmail">Email</label>
+        <input id="regEmail" type="email" placeholder="you@example.com" required>
+      </div>
+      <div class="field">
+        <label for="regRole">I am a…</label>
+        <select id="regRole">
+          <option>Family caregiver</option>
+          <option>Professional caregiver</option>
+          <option>Volunteer</option>
+          <option>Community member</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-coral" style="width: 100%;">Complete registration</button>
+      <div class="success-note" id="regSuccess">✓ You're registered! A confirmation is on its way.</div>
+      <div class="routing-note" id="regRouting">Behind the scenes (demo): this registration just routed into the caregiver record — profile matched, attendance list updated, follow-up queued for staff.</div>
+    </form>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Legacy Home &amp; Respite Care Foundation</h4>
+        <p style="font-size: 13.5px; max-width: 300px;">A nonprofit supporting caregivers of loved ones with dementia — wellness, respite, and community since 2023.</p>
+      </div>
+      <div>
+        <h4>Programs</h4>
+        <a href="programs.html#grants">Wellness Grants</a>
+        <a href="programs.html#respite">Respite Care</a>
+        <a href="events.html">Events</a>
+      </div>
+      <div>
+        <h4>Get Involved</h4>
+        <a href="#" onclick="alert('Demo: partner/volunteer intake form.'); return false;">Volunteer</a>
+        <a href="#" onclick="alert('Demo: organizational partnership form.'); return false;">Partner with us</a>
+        <a href="index.html#donate">Donate</a>
+      </div>
+      <div>
+        <h4>Access</h4>
+        <a href="portal.html">Caregiver Portal</a>
+        <a href="staff.html">Staff Console (demo)</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Legacy Home &amp; Respite Care Foundation · Demo preview — sample data only</span>
+      <span>Built &amp; hosted by X-Centric · Managed Hosted Hub</span>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
