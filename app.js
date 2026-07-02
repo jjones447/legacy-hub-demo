@@ -97,7 +97,7 @@ function agentSend() {
   const t = text.toLowerCase();
   let previewTitle, previewBody;
   if (t.includes('caregiver') && (t.includes('add') || t.includes('new'))) {
-    previewTitle = '👤 New caregiver record';
+    previewTitle = '👤 New Sanctuary member record';
     previewBody = 'Name parsed from your message · programs: as specified<br>Fields: profile, contact, program flags, notes<br>Nothing saved until you confirm.';
   } else if (t.includes('resource') || t.includes('hub')) {
     previewTitle = '📚 Resource hub update';

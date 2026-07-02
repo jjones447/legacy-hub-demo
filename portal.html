@@ -21,7 +21,7 @@
     <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.main-nav').classList.toggle('open')">☰</button>
     <nav class="main-nav">
       <a href="index.html">Home</a>
-      <a href="programs.html">Programs</a>
+      <a href="programs.html">The Sanctuary</a>
       <a href="resources.html">Resource Hub</a>
       <a href="events.html">Events</a>
       <a href="portal.html" class="nav-portal active">Caregiver Portal</a>
@@ -36,7 +36,7 @@
     <div class="login-wrap">
       <div class="login-card">
         <h2>Caregiver Portal</h2>
-        <p class="sub">Your profile, grants, events, and resources — in one secure place.</p>
+        <p class="sub">Your Sanctuary membership — profile, grants, events, and resources in one secure place.</p>
         <div class="field">
           <label for="loginEmail">Email</label>
           <input id="loginEmail" type="email" value="maria.g@example.com">
@@ -63,27 +63,27 @@
 
       <div class="panel" style="margin:0;">
         <h4>🌱 My Wellness Grant</h4>
-        <div class="kv-row"><span class="k">Application</span><span class="v"><span class="badge badge-green">Received · Jun 2</span></span></div>
-        <div class="kv-row"><span class="k">Wellness course</span><span class="v"><span class="badge badge-amber">3 of 5 modules</span></span></div>
-        <div class="kv-row"><span class="k">Next step</span><span class="v">Finish modules 4–5</span></div>
-        <div class="kv-row"><span class="k">Award decision</span><span class="v">After course completion</span></div>
-        <a href="#" class="btn btn-plum btn-sm mt-16" style="display:inline-block;" onclick="alert('Demo: continues the wellness course — progress updates your record automatically.'); return false;">Continue course</a>
+        <div class="kv-row"><span class="k">Membership</span><span class="v"><span class="badge badge-green">Sanctuary member</span></span></div>
+        <div class="kv-row"><span class="k">Application</span><span class="v"><span class="badge badge-amber">In review · Jun 2</span></span></div>
+        <div class="kv-row"><span class="k">Requested for</span><span class="v">Counseling sessions</span></div>
+        <div class="kv-row"><span class="k">Award &amp; care package</span><span class="v">Personalized on approval</span></div>
+        <a href="#" class="btn btn-plum btn-sm mt-16" style="display:inline-block;" onclick="alert('Demo: your application status, review notes, and award details — all from your caregiver record.'); return false;">View application</a>
       </div>
 
       <div class="panel" style="margin:0;">
         <h4>📅 My Events</h4>
-        <div class="timeline-item"><div class="timeline-dot" style="background: var(--green);"></div><div><strong>Coffee &amp; Connect</strong> — Jul 14 <span class="badge badge-green">Registered</span><div class="when">Tuesday 10:00 AM · Community Room</div></div></div>
-        <div class="timeline-item"><div class="timeline-dot" style="background: var(--amber);"></div><div><strong>Dementia Care Basics</strong> — Jul 22<div class="when">Not registered yet</div></div></div>
-        <div class="timeline-item"><div class="timeline-dot"></div><div><strong>Attended:</strong> Coffee &amp; Connect · Jun 10<div class="when">Thanks for coming!</div></div></div>
+        <div class="timeline-item"><div class="timeline-dot" style="background: var(--green);"></div><div><strong>Virtual Support Group</strong> — Wednesdays <span class="badge badge-green">Registered</span><div class="when">5:00–6:00 PM CST · Google Meet</div></div></div>
+        <div class="timeline-item"><div class="timeline-dot" style="background: var(--amber);"></div><div><strong>Memory Social</strong> — Jul 18<div class="when">Not registered yet</div></div></div>
+        <div class="timeline-item"><div class="timeline-dot"></div><div><strong>Attended:</strong> Virtual Support Group · Jun 24<div class="when">Thanks for coming!</div></div></div>
         <a href="events.html" class="btn btn-outline btn-sm mt-16" style="display:inline-block;">Browse all events</a>
       </div>
 
       <div class="panel" style="margin:0;">
-        <h4>🏡 My Respite Care</h4>
-        <div class="kv-row"><span class="k">Hours used (2026)</span><span class="v">12 hrs</span></div>
-        <div class="kv-row"><span class="k">Last visit</span><span class="v">May 24</span></div>
-        <div class="kv-row"><span class="k">Next available</span><span class="v">Respite Day · Aug 16</span></div>
-        <a href="#" class="btn btn-plum btn-sm mt-16" style="display:inline-block;" onclick="alert('Demo (Phase 2): respite booking with capacity + check-in at the community center.'); return false;">Request respite</a>
+        <h4>🏡 My Memory Socials</h4>
+        <div class="kv-row"><span class="k">Attended (2026)</span><span class="v">4 socials</span></div>
+        <div class="kv-row"><span class="k">Last visit</span><span class="v">Jun 20</span></div>
+        <div class="kv-row"><span class="k">Next up</span><span class="v">Memory Social · Jul 18</span></div>
+        <a href="#" class="btn btn-plum btn-sm mt-16" style="display:inline-block;" onclick="alert('Demo (Phase 2): Memory Social registration with capacity + on-site check-in when the community center opens.'); return false;">Register for Jul 18</a>
       </div>
 
       <div class="panel" style="margin:0;">
@@ -109,13 +109,14 @@
         <p style="font-size: 13.5px; max-width: 300px;">A nonprofit supporting caregivers of loved ones with dementia — wellness, respite, and community since 2023.</p>
       </div>
       <div>
-        <h4>Programs</h4>
+        <h4>The Sanctuary</h4>
         <a href="programs.html#grants">Wellness Grants</a>
-        <a href="programs.html#respite">Respite Care</a>
-        <a href="events.html">Events</a>
+        <a href="programs.html#socials">Memory Socials</a>
+        <a href="events.html">Support Group &amp; Events</a>
       </div>
       <div>
         <h4>Get Involved</h4>
+        <a href="#" onclick="alert('Demo: request support / self-care referral form — routes into the caregiver record.'); return false;">Request Support</a>
         <a href="#" onclick="alert('Demo: partner/volunteer intake form.'); return false;">Volunteer</a>
         <a href="#" onclick="alert('Demo: organizational partnership form.'); return false;">Partner with us</a>
         <a href="index.html#donate">Donate</a>
